@@ -1,0 +1,22 @@
+shuruat()
+{
+    adad attendance banao 0;
+
+    jabtak (attendance barabar 0)
+    {
+        likhdo "Attendance not marked!";
+
+        agar (attendance barabar 0)
+        {
+            likhdo "Reminder sent.";
+        }
+        warna
+        {
+            likhdo "Already marked.";
+        }
+
+        attendance banao attendance + 1;
+    }
+
+    likhdo "Attendance marked successfully!";
+}
